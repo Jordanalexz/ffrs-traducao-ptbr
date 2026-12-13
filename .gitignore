@@ -1,0 +1,12 @@
+# arquivos do jogo ou gerados a partir dele (não versionar)
+ext/
+mod/
+*.pak
+*.utoc
+*.ucas
+*.locres
+*.usm
+*.ivf
+work/*.json
+work/out/*.txt
+__pycache__/

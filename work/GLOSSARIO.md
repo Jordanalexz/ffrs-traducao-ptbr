@@ -1,0 +1,690 @@
+# GLOSSÁRIO OBRIGATÓRIO — Final Fantasy Resonance PT-BR
+
+Use exatamente estas traduções quando o termo aparecer no texto (nomes de habilidades, itens, locais, inimigos, títulos).
+
+# terms1 — decisões de terminologia
+
+## Nomes próprios (não traduzir)
+- Personagens, Visões e invocações ficam no original: Rain, Lasswell, Fina, Lid, Nichol, Sakura, Aether, Umbra, Lux, Ignis, Alluvion, Gelidus, Tellus, Ifrit, Shiva, Siren, Titan, Ramuh, Odin, Carbuncle, Leviathan, Bahamut, Gilgamesh, Ultima Weapon.
+- Y’shtola → Y'shtola (apóstrofo reto)
+- Monstros clássicos de FF ficam: Behemoth, Malboro, Tonberry, Cactuar, Gigantuar, Minituar, Adamantoise, Coeurl, Ochu, Roper, Flan, Gil Snapper, Ahriman, Goblin, Imp, Sahagin, Wyvern, Mindflayer, Zone Eater, Gigas, Lopros, Objet d'Art
+
+## Títulos / epítetos
+- Warrior of Light → Guerreiro da Luz
+- Onion Knight → Cavaleiro Cebola
+- Archwitch Fina → Arquibruxa Fina
+- King of Grandshelt → Rei de Grandshelt
+- Emperor X → Imperador X; Crown Prince → Príncipe Herdeiro; Princess → Princesa
+- Former Knight → Ex-Cavaleiro; Former Rebel → Ex-Rebelde
+- Imposter Soldier → Soldado Impostor
+- Chaotic Darkness → Trevas Caóticas
+- The Hunger → A Fome
+- Os Pecados: The Patronizing Pride → O Orgulho Condescendente; The Stagnant Sloth → A Preguiça Estagnada; The Leer of Envy → O Olhar da Inveja; The Swooping Greed → A Ganância Voraz; The Keen of Fury → O Lamento da Fúria; The Unsatiable Gluttony → A Gula Insaciável; The Hollow Intimacy → A Intimidade Vazia
+- Fury → Fúria (Fruit of Fury → Fruto da Fúria; Fury Ring → Anel da Fúria)
+
+## Facções / adjetivos pátrios
+- Aldorian → Aldoriano; Hessian → Hessiano; Zoldaadian → Zoldaadiano; Mysidian → de Mysidia; Imperial Soldier → Soldado Imperial; Rebel → Rebelde
+- Magitek → Magitek (Magitek Armor → Armadura Magitek; Magitek Weapon → Arma Magitek)
+- Wraith Soldier → Soldado Espectral; Praetorian → Pretoriano
+
+## Inimigos genéricos (padrões)
+- Elemental (Fire/Earth/Dark…) → Elemental de Fogo/da Terra/das Trevas; cores: Elemental Verde/Azul/Vermelho/Branco
+- Wisp → Fátuo (Fire Wisp → Fátuo de Fogo; Dark Wisp → Fátuo Sombrio)
+- Dark X → X Sombrio(a); Bomb → Bomba (Dad/Mom Bomb → Papai/Mamãe Bomba); Pot → Pote; Soul → Alma
+- Warlock → Bruxo; Sorcerer/Sorceress → Feiticeiro/Feiticeira; Wizard → Mago; Mage → Mago; Witch → Bruxa
+- Black Mage → Mago Negro; White Mage → Mago Branco
+
+## Locais
+- Sanctum → Santuário; Shrine → Templo (Earth Shrine → Templo da Terra)
+- Cave → Caverna (caverna de chefe: "Caverna de <Monstro>"); Town of X → Cidade de X; Village of X → Vila de X
+- Kingdom of X → Reino de X; Castle → Castelo; Station → Estação; Lake → Lago; Mt. → Monte
+- "X, the Royal Capital" → "X, a Capital Real"; Imperial Capital → Capital Imperial
+- Aquapolis → Aquápole; Magiapolis → Magiápole; Machinopolis → Maquinópole
+- Crystal Tower → Torre de Cristal; Phantom Train → Trem Fantasma; Airship → Aeronave; Colosseum → Coliseu
+- Old Town → Cidade Velha; Plaza → Praça; Hollow → Fosso; Magicite → Magicita
+
+## Buffs/Debuffs (ST_UI_BuffDebuff)
+- Immune → Imune; Resisted → Resistiu; Applied → Aplicado
+
+## Palavras de UI
+- Abilities → Habilidades; Commands → Comandos; Items → Itens; Equipment → Equipamento; Weapons → Armas; Armor → Armaduras; Accessories → Acessórios; Visions → Visões; Party → Grupo; Attributes → Atributos
+- Quest Accepted/Completed/Updated → Missão Aceita/Concluída/Atualizada
+- Staggered → Vulnerável; Chain → Combo; Overkill → Overkill; Limit (LB) → LB
+- ATK/DEF/MAG/SPR/SPD/HP/MP ficam em inglês
+- Clear → Concluído; Clear Rewards → Recompensas de Conclusão; Complete → Completo
+- Skip → Pular; Jump → Saltar; Sprint → Correr; Retry → Tentar Novamente; Return to Title → Voltar ao Título
+- Save/Load → Salvar/Carregar; Log → Registro; Record/New Record → Recorde/Novo Recorde; Options → Opções
+- Active Time Chat → Chat em Tempo Ativo; SELECT RESONANCE → ESCOLHA A RESSONÂNCIA
+- Chapter {ChapterNo} → Capítulo {ChapterNo}; Esper → Esper; Treasure Chest → Baú de Tesouro
+
+
+# terms2 — decisões de terminologia (habilidades)
+
+## Nomes mantidos no original
+- Magias de FF (inclui -ra/-ga/-ja e variações): Fire, Waterga, Aerora, Stonega, Darkra, Banishga, Graviga/Gravija, Sleep(ga), Blind(ga), Poison(ga), Confuse(ga), Silence(ga), Slow(ga), Protect(ga), Shell(ga), Haste(ga), Deprotect/Deshell/Defaith/Debrave, Faith, Bravery, Berserk, Death, Doom, Dispel(ga), Esuna(ga), Arise, Reraise, Syphon, Ruin, Foul, Megaflare
+- Invocações, armas lendárias e golpes com nome próprio: Ifrit, Odin, Zantetsuken, Gungnir, Excalipoor, Shamshir, Braver, Blitz Ace, Shadowbringer, Moonlightbringer, Glücksschmied, Blitzstrahl, Mineuchi, Modus Infernus etc., Doton/Suiton/Katon/Hyoton/Raiton/Huton, Limit Break, Limit Bursts, SOLDIER, Esper, Mechabo
+- Warrior of Light → Guerreiro da Luz; Onion Knight → Cavaleiro Cebola; Archwitch → Arquibruxa (como em terms1)
+
+## Combinações de magia (Magia + sufixo)
+- X Blade → Lâmina X
+- X Knife → Faca X
+- X Slam → Impacto X
+- X Surge → Surto X
+- X Barrage → Rajada X
+- X Beam (inimigo) → Feixe de <Elemento> (Fire Beam → Feixe de Fogo)
+- Level N X → X Nível N
+- Knife of <Status> → Faca de <Status>; Throwing Knife of X → Faca de Arremesso de X
+- X Scroll I/II → Pergaminho de/do X I/II
+- X Infusion → Infusão de X
+- X Immunity Shield → Escudo Imune a X
+
+## Palavras recorrentes em nomes
+- Strike → Golpe; Slash → Corte; Cleave → Talho; Hew → Cutilada; Cut → Cortar
+- Blade → Lâmina; Edge → Gume (Climax Edge → Lâmina Clímax); Sword → Espada; Scythe → Foice; Lance → Lança
+- Breath (ataque) → Sopro; Bad Breath → Mau Hálito
+- Barrage → Rajada; Flurry → Saraivada; Rapid Fire → Disparo Rápido
+- Barrier → Barreira; Guard → Guarda; Defend → Defender; Cover → Cobrir
+- Stance → Postura; Formation → Formação; Array → Arranjo; Tactic → Tática
+- Counter → Contra-ataque; Countermeasure → Contramedida
+- Judgment → Julgamento; Wrath → Ira; Fury → Fúria; Rage → Raiva; Rampage → Alvoroço; Frenzy → Frenesi
+- Dark (adjetivo) → Sombrio(a); Darkness → Trevas; Holy (adjetivo) → Sagrado
+- Steal X → Roubar X; Summon X → Invocar X; Dismiss → Dispensar
+- Warp → Teleporte; Job → Classe; Boost → Impulso; Overload → Sobrecarga
+- Mist <item> → <item> em Névoa; "Gimme a X!" → "Me dá um X!"
+- True X → X Verdadeiro; X+ → X+
+
+## Passivas
+- Stagger → Quebra (barra de quebra; o estado Staggered segue terms1 = Vulnerável)
+- Stagger Power +N% → Poder de Quebra +N%; on Stagger → ao Quebrar
+- HP/MP/ATK +N% → igual; Up → + (Drop Rate Up → Taxa de Drop+)
+- Physical/Magic Attack → Ataque Físico/Mágico; Defense → Defesa Física/Mágica
+- Critical Hit Rate → Taxa de Crítico; on Critical Hit → com Crítico
+- Healing Magic → Magia de Cura; Speed → Velocidade; Evasion/Evade → Evasão
+- Resist X → Resistência a X; X Immunity → Imunidade a X; X Eater → Absorver X
+- Nullify X → Anular X; Add X → Infligir X; Imbue X → Imbuir X
+- Auto-X → Auto-X (Auto-Proteção, Auto-Aceleração…); X Opener → X Inicial
+- at Half HP → com Metade do HP; when Taking Damage → ao Sofrer Dano
+- on Attack → ao Atacar; on Defeating Foes → ao Derrotar Inimigos
+- Fill LB → Encher LB; Restore HP/MP → Recuperar HP/MP; LB Charge → Carga de LB
+- Double X → X Dobrado(a); Half/Halve → pela Metade; Costly → Custoso(a)
+- Mastery → Maestria; Spellblade → Lâmina Mágica; Dualcast → Conjuração Dupla
+- Status nas passivas usam o nome de status do GUIA (Proteção, Escudo Mágico, Aceleração, Regeneração, Reflexo, Lentidão, Fúria, Fé, Bravura); Deshell/Deprotect ficam como nome da magia
+
+## Comandos / filtros
+- Skills → Técnicas (X's Skills → Técnicas de X); Abilities → Habilidades
+- Spirit of X → Espírito de X; Support → Suporte; Supporting → Apoio; Mastery Abilities → Habilidades Mestras
+
+
+# terms3 — decisões recorrentes (EN → PT-BR)
+
+## Variantes gramaticais
+- base → Título; _sg/_pl → minúsculas (nomes próprios mantêm maiúscula: Genji, Fujin, Thor, Gaia, Ártemis, Eibon, R'lyeh, Reflect, Protect, Ultima…)
+- _det_sg → um/uma + nome; "the …" → o/a/os/as + nome
+- a suit of X armor → uma armadura de X; a set of X gear → um traje X
+- a pair of … → um par de … / pares de … (brincos, óculos, luvas, sandálias, sapatos, lentes, munhequeiras)
+- a strand/string of beads → um colar de contas …; a vial of → um frasco de
+- a copy of <livro> → um exemplar do/da <Título> / exemplares do/da <Título>
+- Armas lendárias com nome próprio ficam iguais e com maiúscula em todas as variantes (Excalibur, Ragnarok, Masamune, Murasame, Arcturus/Arcturi, Caelum Renatum, Codex Belli…); katanas japonesas mantêm o nome (gênero feminino)
+
+## Armas
+- Sword → Espada; Longsword → Espada Longa; Greatsword → Montante; Saber/Sabre → Sabre; Blade → Lâmina
+- Katana → Katana; Odachi → Odachi; Falchion → Falcião
+- Bow → Arco; Longbow → Arco Longo; Shortbow → Arco Curto; Crossbow → Besta; Ballista → Balista
+- Hammer → Martelo; Mallet → Malho; Maul → Marreta; Sledgehammer → Marreta; Mace → Maça; Gavel → Malhete; Warpick → Picareta de Guerra
+- Grimoire → Grimório; Tome → Tomo; Book of … → Livro de/da …; Codex → Codex
+- Whip → Chicote; Birch → Vara; Kusarigama → Kusarigama
+- Rifle → Rifle; Cannon → Canhão; Gatling Gun → Metralhadora Gatling; Firearm → Arma de Fogo
+- Staff → Cajado; Rod → Cetro; Wand → Varinha; Baton → Bastão
+- …breaker/…killer/…piercer → compostos com hífen (Quebra-Guarda, Mata-Feras, Perfura-Rochas)
+- Ancient … → … Ancestral; Rune … → … Rúnico/a; Lunar → Lunar; Mirage → Miragem
+- Mythril Sword/Rod… → … de Mitrilo; Bronze/Iron/Silver/Gold → de Bronze/de Ferro/de Prata/de Ouro
+
+## Armaduras
+- Armor → Armadura; Genji Armor → Armadura Genji; Chestplate → Peitoral; Cuirass → Couraça; Plate → Placa
+- Mail → Cota (Scale Mail → Cota de Escamas); Scales → Escamas (det: uma cota de escamas …)
+- Jacket → Jaqueta; Vest → Colete; Coat → Casaco; Garb/Gear/Suit → Traje; Tunic → Túnica
+- Robe → Manto; Robes → Vestes; Cloak/Cape → Capa; Veil → Véu; Vesture → Veste; Surplice → Sobrepeliz
+- Lorica Sancta / Lorica Apocalyptica → mantidas (plural Loricae …)
+
+## Acessórios
+- Ring → Anel; Earrings → Brincos; Armlet → Bracelete; Pendant → Pingente; Amulet/Charm → Amuleto
+- Hairpin → Grampo; Circlet → Diadema; Tiara → Tiara; Headband → Faixa de Cabeça; Hairband → Faixa de Cabelo
+- Gloves → Luvas; Sandals → Sandálias; Shoes → Sapatos; Glasses → Óculos; Monocle → Monóculo
+- Badge → Insígnia; Seal → Selo; Crest → Brasão; Medallion → Medalhão; Bell → Sino; Belt → Cinturão
+- Ribbon → Fita; Super Ribbon → Super Fita; Talisman → Talismã; Philosopher's Stone → Pedra Filosofal
+
+## Consumíveis
+- Potion → Poção; Hi-Potion → Hi-Poção; X-Potion → X-Poção; Ether → Éter; Turbo Ether → Turbo Éter; X-Ether → X-Éter
+- Mist Potion/Ether… → Poção/Éter… em Névoa
+- Elixir → Elixir; Megalixir → Megalixir; Phoenix Down → Pena de Fênix; Phoenix Pinion → Pluma de Fênix
+- Antidote Herb → Erva Antídoto; Echo Herb → Erva do Eco; Eye Drops → Colírio; Remedy → Remédio
+- Gold Needle → Agulha de Ouro; Smelling Salts → Sais Aromáticos; Herb of Awakening → Erva do Despertar
+- Flame/Ice/Wind/Earth/Lightning/Water Scroll I/II → Pergaminho de Fogo/Gelo/Vento/Terra/Raio/Água I/II
+- Knife of Poison/Blind/Silence/Sleep… → Faca do Veneno/da Cegueira/do Silêncio/do Sono…
+- Tent → Tenda; Smoke Bomb → Bomba de Fumaça; Golden Shell → Concha Dourada
+
+## Itens valiosos
+- Magicite → Magicita; Magicite Shard/Cryst → Fragmento/Cristal de Magicita; Adamantite → Adamantita
+- Key → Chave; Key Card → Cartão-Chave; Proof of Victory → Prova de Vitória; Magitek → Magitek
+
+
+## Tabela de termos (English → Português)
+
+- 1,000 Needles → 1.000 Agulhas
+- 10,000 Needles → 10.000 Agulhas
+- ??? → ???
+- Abilities → Habilidades
+- Abyss → Abismo
+- Accessories → Acessórios
+- Active Time Chat → Chat em Tempo Ativo
+- Adamantite → Adamantita
+- Aether → Aether
+- Aileen → Aileen
+- Airship → Aeronave
+- All → Todos
+- Alluvion → Alluvion
+- Amelia → Amelia
+- Aqua Breath → Sopro Aquático
+- Arcane Library → Biblioteca Arcana
+- Arch Gargoyle → Arquigárgula
+- Archwitch Fina → Arquibruxa Fina
+- Archwitch’s Grimoire → Grimório da Arquibruxa
+- Arcturus → Arcturus
+- Arise → Arise
+- Armor → Armaduras
+- Arsha → Arsha
+- Artemis Bow → Arco de Ártemis
+- Ascension → Ascensão
+- Assaulting Warcry → Grito de Investida
+- Attack → Atacar
+- Attributes → Atributos
+- Auto → Auto
+- Ayaka → Ayaka
+- Babushka → Babushka
+- Back → Voltar
+- Bad Breath → Mau Hálito
+- Bahamut → Bahamut
+- Banner Oath → Juramento do Estandarte
+- Barrage → Rajada
+- Barrier Shift → Troca de Barreira
+- Bartz → Bartz
+- Behemoth → Behemoth
+- Berserk → Berserk
+- Beyond Hope → Além da Esperança
+- Bioblaster → Bioblaster
+- Black Hole → Buraco Negro
+- Black Mage → Mago Negro
+- Black Magic → Magia Negra
+- Blade Torrent → Torrente de Lâminas
+- Blaster → Blaster
+- Blind → Blind
+- Blistering Hellfire → Fogo Infernal Escaldante
+- Blizzaga → Blizzaga
+- Blizzaga Barrage → Rajada Blizzaga
+- Blizzara → Blizzara
+- Blue Wing → Asa Azul
+- Bomb → Bomba
+- Bonus Phase → Fase Bônus
+- Borin → Borin
+- Boy → Garoto
+- Braver → Braver
+- Bravery → Bravery
+- Broken Sword → Espada Quebrada
+- Byblos → Byblos
+- Camille → Camille
+- Cancel → Cancelar
+- Capital Station → Estação da Capital
+- Captain → Capitão
+- Carapace → Carapaça
+- Carbuncle → Carbuncle
+- Carmine Inferno → Inferno Carmim
+- Castle Plaza → Praça do Castelo
+- Cat → Gato
+- Cave of Waters → Caverna das Águas
+- Cavern of Swords → Caverna das Espadas
+- Cecil → Cecil
+- Centipede → Centopeia
+- Chain → Combo
+- Chairman → Presidente
+- Chaotic Darkness → Trevas Caóticas
+- Charge → Investida
+- Charge Wave Cannon → Carregar Canhão de Ondas
+- Charlotte → Charlotte
+- Chef’s Knife → Faca do Chef
+- Chimera → Quimera
+- Chloe → Chloe
+- Chomp → Abocanhar
+- Clear → Concluído
+- Cling → Agarrar
+- Clive → Clive
+- Close → Fechar
+- Cloud → Cloud
+- Coin Toss → Cara ou Coroa
+- Colossal Shantotto II → Shantotto Colossal II
+- Colosseum → Coliseu
+- Commands → Comandos
+- Concentrate → Concentrar
+- Confirm → Confirmar
+- Confuse → Confuse
+- Constrict → Constrição
+- Continue → Continuar
+- Cover → Cobrir
+- Crimson Saber → Sabre Carmesim
+- Cross-Slash → Corte Cruzado
+- Crown Prince Shera → Príncipe Herdeiro Shera
+- Crystal Tower → Torre de Cristal
+- Crystal Tower - Middle Reach → Torre de Cristal - Nível Intermediário
+- Crystal Tower - Upper Reach → Torre de Cristal - Nível Superior
+- Cure → Cure
+- Cut → Cortar
+- Dabih → Dabih
+- Dad Bomb → Papai Bomba
+- Dalim → Dalim
+- Damage → Dano
+- Dark → Dark
+- Dark Abyss → Abismo Sombrio
+- Dark Bahamut → Bahamut Sombrio
+- Dark Edge → Gume Sombrio
+- Darkness → Trevas
+- Darkness’s Advance → Avanço das Trevas
+- Darkness’s Dawn → Aurora das Trevas
+- Dawn of Judgment → Aurora do Julgamento
+- Death → Death
+- Debrave → Debrave
+- Defaith → Defaith
+- Defend → Defender
+- Deprotect → Deprotect
+- Deprotega → Deprotega
+- Deshell → Deshell
+- Details → Detalhes
+- Devour → Devorar
+- Dew of Reprieve → Orvalho do Alívio
+- Doom → Doom
+- Dr. Lazarov → Dr. Lazarov
+- Dragon → Dragão
+- Dragon’s Maw → Goela do Dragão
+- Drain → Drain
+- Dual Guns → Pistolas Duplas
+- Dwarven Forge → Forja Anã
+- Dwarves → Anões
+- Dystopia → Distopia
+- Earth Shrine → Templo da Terra
+- El Niño → El Niño
+- Elfdrit → Elfdrit
+- Elnath → Elnath
+- Emma → Emma
+- Emperor Shera → Imperador Shera
+- Emperor Sozhe → Imperador Sozhe
+- Enterprise Airstrike → Ataque Aéreo Enterprise
+- Epimetheus → Epimeteu
+- Equipment → Equipamento
+- Errand’s End → Fim da Missão
+- Escape → Escapar
+- Esuna → Esuna
+- Eternal Blue → Azul Eterno
+- Europa → Europa
+- Evan → Evan
+- Everyone’s Grudge → Rancor de Todos
+- Execution → Execução
+- Explode → Explodir
+- Faith → Faith
+- Fall back, fellas! → Recuar, pessoal!
+- Feed → Alimentar-se
+- Fel Meteor → Meteoro Vil
+- Fina → Fina
+- Fina’s Psyche → Psique de Fina
+- Fira → Fira
+- Fira Barrage → Rajada Fira
+- Firaga → Firaga
+- Fire → Fire
+- Fire Beam → Feixe de Fogo
+- Fire Birch → Vara de Fogo
+- Firion → Firion
+- Fist of Fury → Punho da Fúria
+- Flame → Chama
+- Flare → Flare
+- Flare Star → Estrela Flamejante
+- Flee → Fugir
+- Focus → Focar
+- Formation → Formação
+- Formation: Assail → Formação: Assalto
+- Formation: Bulwark → Formação: Baluarte
+- Formation: Charge → Formação: Investida
+- Foxie → Foxie
+- Fryevia → Fryevia
+- Fury → Fúria
+- Gaia Hammer → Martelo de Gaia
+- Gaia’s Wrath → Ira de Gaia
+- Ganymede → Ganimedes
+- Gargoyle → Gárgula
+- Gelidus → Gelidus
+- Genji Gloves → Luvas Genji
+- Giant → Gigante
+- Gigantuar → Gigantuar
+- Gil Farmer → Coletor de Gil
+- Gil Snapper → Gil Snapper
+- Gilgamesh → Gilgamesh
+- Gimme! Gimme! → Me dá! Me dá!
+- Girl → Garota
+- Glint of Verglas → Brilho da Geada
+- Goal → Objetivo
+- Goblin → Goblin
+- Gold Hairpin → Grampo de Ouro
+- Gold Needle → Agulha de Ouro
+- Graceful Deluge → Dilúvio Gracioso
+- Grand Slash → Grande Corte
+- Grandshelt Castle → Castelo de Grandshelt
+- Grandshelt, the Royal Capital → Grandshelt, a Capital Real
+- Green Wing → Asa Verde
+- Gronoa Shrine → Templo de Gronoa
+- Guard → Guarda
+- Guardian → Guardião
+- Guarding Smite → Golpe Protetor
+- Haste → Haste
+- Heavenly Wind → Vento Celestial
+- Hellfire → Fogo Infernal
+- Help → Ajuda
+- Hide → Esconder
+- High-Power Generator → Gerador de Alta Potência
+- Holy → Holy
+- Hone Senses → Aguçar Sentidos
+- Ifrit → Ifrit
+- Ignis → Ignis
+- Ilias → Ilias
+- Immune → Imune
+- Imperial Hotel → Hotel Imperial
+- Improvement → Melhoria
+- Incisors → Incisivos
+- Infernal Hollow → Fosso Infernal
+- Info Dealer → Informante
+- Ipooh → Ipooh
+- Items → Itens
+- Jake → Jake
+- Jenova Cells → Células de Jenova
+- Jump → Saltar
+- Kellis Station → Estação Kellis
+- King Gil Snapper → Gil Snapper Rei
+- King of Grandshelt → Rei de Grandshelt
+- Kingdom of Grandshelt → Reino de Grandshelt
+- Kingdom of Pharm → Reino de Pharm
+- Knight of the Sacred Frost → Cavaleiro da Geada Sagrada
+- Kolobos Ruins → Ruínas de Kolobos
+- Lake Dorr → Lago Dorr
+- Lake Ryusei → Lago Ryusei
+- Lance → Lança
+- Land → Aterrissar
+- Lasswell → Lasswell
+- Last Resonance → Última Ressonância
+- Last Resort → Último Recurso
+- Launcher → Lançador
+- Lazarov → Lazarov
+- Leah → Leah
+- Left Arm → Braço Esquerdo
+- Level 3 Flare → Flare Nível 3
+- Level 5 Death → Death Nível 5
+- Leviathan → Leviathan
+- Libra → Libra
+- Lid → Lid
+- Lightning → Lightning
+- Lightning Strike → Golpe de Raio
+- Limit Bursts → Limit Bursts
+- Load → Carregar
+- Log → Registro
+- Lordly Robes → Vestes Senhoriais
+- Lost Cave → Caverna Perdida
+- Luka → Luka
+- Luminant Purifier → Purificador Luminoso
+- Lux → Lux
+- Maelstrom → Voragem
+- Mage → Mago
+- Magi-tenna → Magiantena
+- Magic → Magia
+- Magic Boost → Impulso Mágico
+- Magic Warcry → Grito Mágico
+- Magicite → Magicita
+- Magitek Airship Passkey → Passe da Aeronave Magitek
+- Magitek Armor → Armadura Magitek
+- Magitek Armor Key → Chave da Armadura Magitek
+- Magitek Weapon → Arma Magitek
+- Man → Homem
+- Map → Mapa
+- Masamune → Masamune
+- Masamune in Waiting → Masamune à Espera
+- Mastery Abilities → Habilidades Mestras
+- Mecha Behemoth → Mecha Behemoth
+- Mecha Fat Chocobo → Mecha Chocobo Gordo
+- Mechabo → Mechabo
+- Mechabo Tackle → Trombada do Mechabo
+- Mechamog Scan → Varredura Mechamog
+- Megaflare → Megaflare
+- Megavolt → Megavolt
+- Meltdown → Colapso
+- Mercedes → Mercedes
+- Merchant → Mercador
+- Metal Gigantuar → Gigantuar de Metal
+- Meteor → Meteor
+- Mighty Guard → Guarda Poderosa
+- Mimic → Imitar
+- Mirage → Miragem
+- Mirage Vest → Colete Miragem
+- Mobliz Shipyard → Estaleiro de Mobliz
+- Moogle → Moogle
+- Moogle of Light → Moogle da Luz
+- Mother → Mãe
+- Mozul Station → Estação Mozul
+- Mt. Reizan → Monte Reizan
+- Mt. Thunderclap → Monte Trovoada
+- Multiply → Multiplicar
+- Nameless Ruins → Ruínas sem Nome
+- Needle → Agulha
+- Negation → Negação
+- Next → Próximo
+- Nichol → Nichol
+- Nightmare Scythe → Foice do Pesadelo
+- Noctis → Noctis
+- Oblivion Palace → Palácio do Esquecimento
+- Obsidian Vortex → Vórtice de Obsidiana
+- Ochu → Ochu
+- Odin → Odin
+- Off → Desligado
+- Old Man → Idoso
+- Old Town, Olderion → Cidade Velha, Olderion
+- Olderion Federation → Federação de Olderion
+- Olderion, the Aquapolis → Olderion, a Aquápole
+- Omega → Omega
+- Onion Knight → Cavaleiro Cebola
+- Options → Opções
+- Orange Wing → Asa Laranja
+- Orbs of Light → Orbes de Luz
+- Other → Outras
+- Overclock → Overclock
+- Overclock Zero → Overclock Zero
+- Overkill → Overkill
+- Ozetta → Ozetta
+- Paradise Lost → Paraíso Perdido
+- Party → Grupo
+- Petrifying Gaze → Olhar Petrificante
+- Phantom Train → Trem Fantasma
+- Placidity → Placidez
+- Play → Jogar
+- Plaza → Praça
+- Plunge → Mergulho
+- Poison → Poison
+- Poison Gas → Gás Venenoso
+- Poison Tail → Cauda Venenosa
+- Pollen → Pólen
+- Potion → Poção
+- Pray → Orar
+- Princess Lapis → Princesa Lapis
+- Prism cores absorbed! → Núcleos prismáticos absorvidos!
+- Prologue → Prólogo
+- Protect → Protect
+- Provoke → Provocar
+- Purify → Purificar
+- Raegen → Raegen
+- Rage → Raiva
+- Ragnarok → Ragnarok
+- Rain → Rain
+- Raise → Raise
+- Ramuh → Ramuh
+- Rapid Fire → Disparo Rápido
+- Reappear → Reaparecer
+- Rebel Hideout → Esconderijo Rebelde
+- Reckoning → Acerto de Contas
+- Recommended Level → Nível Recomendado
+- Recovery → Recuperação
+- Red Spiral → Espiral Vermelha
+- Red Wing → Asa Vermelha
+- Reflect → Reflect
+- Regen → Regen
+- Reinforcement → Reforço
+- Reinforcement Counter → Contra-ataque de Reforço
+- Remove → Remover
+- Rend → Dilacerar
+- Reraise → Reraise
+- Resisted → Resistiu
+- Resonance Stone → Pedra da Ressonância
+- Restore → Restaurar
+- Retry → Tentar Novamente
+- Return to Title → Voltar ao Título
+- Revive → Reviver
+- Right Arm → Braço Direito
+- Right Hand → Mão Direita
+- Rocket Punch → Soco Foguete
+- Rogue Magitek Weapon → Arma Magitek Descontrolada
+- Rolan → Rolan
+- Rose Circlet → Diadema de Rosas
+- Roselia → Roselia
+- Roy → Roy
+- Royal Guard → Guarda Real
+- Ruby Cave → Caverna de Rubi
+- Ruin → Ruin
+- Sadalsuud → Sadalsuud
+- Sage’s Eye → Olho do Sábio
+- Sakura → Sakura
+- Salvation Scythe → Foice da Salvação
+- Sanctissimus Shrine → Templo Sanctissimus
+- Sarah → Sarah
+- Sasuke’s Blade → Lâmina de Sasuke
+- Save → Salvar
+- Scars of Time → Cicatrizes do Tempo
+- Scott → Scott
+- Seal of Conviction → Selo da Convicção
+- Self-Destruct → Autodestruição
+- Sephiroth → Sephiroth
+- Sergeant → Sargento
+- Shamshir → Shamshir
+- Shantotto → Shantotto
+- Shell → Shell
+- Shiden → Shiden
+- Shinryu → Shinryu
+- Shipyard → Estaleiro
+- Shiva → Shiva
+- Shut → Shut
+- Silence → Silence
+- Silver Lance → Lança de Prata
+- Silvia → Silvia
+- Simon → Simon
+- Siren → Siren
+- Siren’s Tower → Torre de Siren
+- Skill Flow → Fluxo de Técnicas
+- Skills → Técnicas
+- Skip → Pular
+- Slap → Tapa
+- Slash → Corte
+- Sleep → Sleep
+- Slow → Slow
+- Snort → Bufar
+- Sol → Sol
+- Sophia → Sophia
+- Speed → Velocidade
+- Spellblade → Lâmina Mágica
+- Spellblade-Rapid Fire → Lâmina Mágica-Disparo Rápido
+- Sprint → Correr
+- Squall → Squall
+- Ssstay out of my way! → Sssaia do meu caminho!
+- Stab → Estocada
+- Staggered → Vulnerável
+- Start → Iniciar
+- Steal → Roubar
+- Stone → Stone
+- Stormbound Smite → Golpe da Tempestade
+- Summon Dark Bahamut → Invocar Bahamut Sombrio
+- Super Salubrious Salad Stem → Talo de Salada Supersaudável
+- Switch → Trocar
+- System → Sistema
+- Tackle → Trombada
+- Tactic: Fluid Warfare → Tática: Guerra Fluida
+- Tailing the Truth → No Rastro da Verdade
+- Tarvos → Tarvos
+- Tatenashi Armor → Armadura Tatenashi
+- Tellus → Tellus
+- Tentacle → Tentáculo
+- Terra → Terra
+- The Divine Signet → O Selo Divino
+- The Keen of Fury → O Lamento da Fúria
+- The Power Within → Poder Interior
+- Thief → Ladrão
+- Thief’s Trick → Truque de Ladrão
+- Thor’s Hammer → Martelo de Thor
+- Throw → Arremessar
+- Throw Down the Gauntlet → Lançar o Desafio
+- Thunder → Thunder
+- Thunder Beam → Feixe de Raio
+- Thunderfall → Queda Trovejante
+- Thwack → Pancada
+- Tidal Wave → Maremoto
+- Tidus → Tidus
+- Timber Tracks → Trilhos Madeireiros
+- Titan → Titan
+- Tonitus → Tonitus
+- Total → Total
+- Tower of Mysidia → Torre de Mysidia
+- Tranquility → Tranquilidade
+- Trigger → Gatilho
+- Tronn → Tronn
+- True Victoria → Victoria Verdadeira
+- Turtle Shell → Casco de Tartaruga
+- Typhon → Typhon
+- Ultima → Ultima
+- Ultima Beam → Feixe Ultima
+- Ultima Weapon → Ultima Weapon
+- Umbra → Umbra
+- Underground Tunnel → Túnel Subterrâneo
+- Upgrade → Aprimoramento
+- Vaan → Vaan
+- Verun → Verun
+- Victoria → Victoria
+- Victoria? → Victoria?
+- Vindemiatrix → Vindemiatrix
+- Visions → Visões
+- Wait → Esperar
+- Wandering Lands → Terras Errantes
+- Wardens of the Aquapolis → Guardiões da Aquápole
+- Warp-Strike → Golpe Teleporte
+- Warrior of Light → Guerreiro da Luz
+- Water → Water
+- Water Shrine → Templo da Água
+- Waterfall Way → Caminho da Cachoeira
+- Wave Cannon → Canhão de Ondas
+- Weapons → Armas
+- Weapons Factory → Fábrica de Armas
+- Whip → Chicotada
+- White Jade Stone → Pedra de Jade Branco
+- White Mage → Mago Branco
+- White Magic → Magia Branca
+- White Whorl → Redemoinho Branco
+- White Wind → Vento Branco
+- Wilhelm → Wilhelm
+- Wind Shrine → Templo do Vento
+- Witching Hour → Hora das Bruxas
+- Wizard’s Rod → Cetro do Feiticeiro
+- Woman → Mulher
+- Yes → Sim
+- Y’shtola → Y'shtola
+- Zantetsuken → Zantetsuken
+- Zidane → Zidane
+- Zile → Zile
+- Zoldaad Castle → Castelo de Zoldaad
+- Zoldaad Castle Plaza → Praça do Castelo de Zoldaad
+- Zoldaad, the Imperial Capital → Zoldaad, a Capital Imperial
